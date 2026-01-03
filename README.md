@@ -32,7 +32,7 @@ The project uses `TinyLlama/TinyLlama-1.1B-Chat-v1.0` as the base model.
 4-bit quantization (`bnb_4bit_quant_type="nf4"`) is applied using `bitsandbytes` to reduce memory footprint.
 
 ### LoRA Configuration
-Low-Rank Adaptation (LoRA) is configured with `lora_r=16`, `lora_alpha=16`, and `lora_dropout=0.1` for efficient parameter updates during fine-tuning.
+Low-Rank Adaptation (LoRA) is configured for efficient parameter updates during fine-tuning.
 
 ### Training
 The model is fine-tuned using the `SFTTrainer` from the `trl` library with custom `TrainingArguments`.
